@@ -1,6 +1,6 @@
 # RecallGuard MCP Server (`recallguard-mcp`)
 
-Model Context Protocol (MCP) server providing deterministic product recall screening against **46,642 verified US & Canadian government recall records** (`1,508` CPSC + `10,922` FDA + `34,212` Health Canada/CFIA/Transport Canada) with native `x402 v2` micropayment settlement on Base Mainnet (`USDC`).
+Model Context Protocol (MCP) server providing deterministic product recall screening against **54,000+ records, rebuilt daily** (US CPSC, US FDA, and Health Canada/CFIA/Transport Canada) with native `x402 v2` micropayment settlement on Base Mainnet (`USDC`).
 
 ![Status: Live Production](https://img.shields.io/badge/status-live_production-10b981)
 ![Smithery: Grade A Certified](https://img.shields.io/badge/Smithery-Grade_A_Certified-6366f1)
@@ -56,11 +56,11 @@ npm install recallguard-mcp
 
 | Tool | Underlying Endpoint | Price | Description |
 |------|---------------------|-------|-------------|
-| **`health`** | `GET /api/v1/health` | **Free** | Verifies API status, dataset build timestamp (`2026-10-11T17:17:54Z`), and record count (`46,642`) |
+| **`health`** | `GET /api/v1/health` | **Free** | Verifies API status, dataset build timestamp (rebuilt daily; current as of December 2026), and record count (`54,000+`) |
 | **`feed`** | `GET /api/v1/feed` | **$0.05 USDC** (`50000` atomic) | Returns latest CPSC/FDA/Health Canada recall feed with date and limit filters |
-| **`match`** | `POST /api/v1/match` | **$0.10 USDC** (`100000` atomic) | Screens an array of inventory items (`name`, `brand`, `upc`, `sku`) against `46,642` recalls |
+| **`match`** | `POST /api/v1/match` | **$0.10 USDC** (`100000` atomic) | Screens an array of inventory items (`name`, `brand`, `upc`, `sku`) against `54,000+` recalls |
 
-- **Human / Enterprise Checkout (Stripe):** Single SKU Audit (**$30**) or Continuous Watchlist Pro (**$99/mo**) via [`offers.json`](https://www.nanoempireai.com/offers.json).
+- **Human / Enterprise Checkout (Stripe):** Single SKU Audit (**$30**) or Merchant Shield continuous monitoring (**$99 CAD/mo**), or wholesale data licence (**$2,400/yr**) via [`offers.json`](https://www.nanoempireai.com/offers.json).
 
 ---
 
