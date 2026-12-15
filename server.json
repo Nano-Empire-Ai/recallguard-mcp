@@ -2,13 +2,23 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.nanoempireai/recallguard",
   "title": "RecallGuard",
-  "description": "MCP server for screening products against 54,000+ US/Canadian (CPSC/FDA/Health Canada) recalls, rebuilt daily.",
+  "description": "MCP server for screening products against 54,000+ US/Canadian (CPSC/FDA/Health Canada) recalls, rebuilt daily, with dual x402 v1/v2 Base USDC settlement.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/Nano-Empire-Ai/recallguard-mcp",
     "source": "github"
   },
   "websiteUrl": "https://www.nanoempireai.com",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "recallguard-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
